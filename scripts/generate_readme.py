@@ -118,7 +118,7 @@ def credits(book: dict) -> str:
             parts.append(f"<b>Coautores:</b> {escape(', '.join(authors[1:]))}")
     for item in book.get("contributors", []):
         parts.append(f"<b>{ROLES.get(item['role'], item['role'].title())}:</b> {escape(item['name'])}")
-    return " · ".join(parts) if parts else "<b>Autoria:</b> não identificada"
+    return "<br>".join(parts) if parts else "<b>Autoria:</b> não identificada"
 
 
 def link_set(book: dict, dist: dict) -> str:
@@ -139,9 +139,9 @@ def book_block(book: dict, dist: dict) -> str:
         "<p>",
         f'<a href="{pdf}"><img align="left" src="{cover}" width="82" alt="Capa de {title}"></a>',
         f'<b><a href="{pdf}">{title}</a></b><br>',
-        f"{credits(book)}<br>",
+        f"<sub>{credits(book)}<br>",
         f"{escape(book['description'])}<br>",
-        f"<sub><b>Idioma:</b> {lang} · {link_set(book, dist)}</sub>",
+        f"<b>Idioma:</b> {lang} · {link_set(book, dist)}</sub>",
         "</p>",
         '<br clear="left">',
     ])
@@ -187,7 +187,7 @@ def build() -> tuple[str, int, list[str]]:
         "</picture></p>",
         "",
         "<details>",
-        "<summary><sub>Selecionar categoria</sub></summary>",
+        "<summary>Selecionar categoria</summary>",
         "",
         "<p><sub>",
         cat_list,
