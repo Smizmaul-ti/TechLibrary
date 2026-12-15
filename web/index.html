@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tech Library | Biblioteca Dev</title>
+  <meta name="description" content="Curadoria de livros e referências técnicas para estudo, consulta e evolução profissional em tecnologia.">
+  <link rel="canonical" href="https://smizmaul-ti.github.io/TechLibrary/">
+  <link rel="icon" type="image/svg+xml" href="../assets/branding/favicon.svg">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tech Library">
+  <meta property="og:title" content="Tech Library | Biblioteca Dev">
+  <meta property="og:description" content="Curadoria de livros e referências técnicas para estudo, consulta e evolução profissional em tecnologia.">
+  <meta property="og:url" content="https://smizmaul-ti.github.io/TechLibrary/">
+  <meta property="og:image" content="https://smizmaul-ti.github.io/TechLibrary/assets/branding/techlibrary-header-dark.svg">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tech Library | Biblioteca Dev">
+  <meta name="twitter:description" content="Curadoria de livros e referências técnicas para estudo, consulta e evolução profissional em tecnologia.">
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("tl-theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = saved === "dark" || saved === "light" ? saved : (prefersDark ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (e) {
+        var fallbackDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        document.documentElement.setAttribute("data-theme", fallbackDark ? "dark" : "light");
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div class="banner-wrap">
+        <img
+          id="header-banner"
+          src="../assets/branding/techlibrary-header-light.svg"
+          alt="Tech Library — Livros e referências em tecnologia. Curadoria de livros e referências técnicas para estudo, consulta e evolução profissional em tecnologia."
+          width="740"
+          height="150"
+        >
+      </div>
+
+      <div class="metrics-bar" aria-label="Indicadores do acervo">
+        <div class="metrics-group">
+          <svg class="metric-icon" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1.0" y="6.6" width="4.6" height="12.4" rx="1.2"/>
+              <rect x="7.7" y="3.2" width="4.6" height="15.8" rx="1.2"/>
+              <rect x="14.4" y="4.9" width="4.6" height="14.1" rx="1.2"/>
+            </g>
+          </svg>
+          <span class="metric-text"><strong id="metric-books">104</strong> Livros</span>
+        </div>
+
+        <span class="metrics-sep" aria-hidden="true"></span>
+
+        <div class="metrics-group">
+          <svg class="metric-icon" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true">
+            <g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round">
+              <rect x="1.5" y="3.2" width="7.2" height="7.2" rx="1.6"/>
+              <rect x="11.3" y="3.2" width="7.2" height="7.2" rx="1.6"/>
+              <rect x="1.5" y="12.6" width="7.2" height="7.2" rx="1.6"/>
+              <rect x="11.3" y="12.6" width="7.2" height="7.2" rx="1.6"/>
+            </g>
+          </svg>
+          <span class="metric-text"><strong id="metric-cats">8</strong> Áreas do conhecimento</span>
+        </div>
+
+        <span class="metrics-sep" aria-hidden="true"></span>
+
+        <div class="metrics-group metrics-flags" aria-label="Idiomas: Português (Brasil) e Inglês">
+          <svg viewBox="0 0 20 14" width="20" height="14" aria-hidden="true">
+            <rect width="20" height="14" rx="2" fill="#009B3A"/>
+            <polygon points="10,2 18,7 10,12 2,7" fill="#FFDF00"/>
+            <circle cx="10" cy="7" r="3" fill="#002776"/>
+          </svg>
+          <span class="flag-dot" aria-hidden="true">·</span>
+          <svg viewBox="0 0 20 14" width="20" height="14" aria-hidden="true">
+            <defs><clipPath id="us-flag-clip"><rect width="20" height="14" rx="2"/></clipPath></defs>
+            <g clip-path="url(#us-flag-clip)">
+              <rect width="20" height="14" fill="#FFFFFF"/>
+              <rect y="0" width="20" height="2" fill="#B22234"/>
+              <rect y="4" width="20" height="2" fill="#B22234"/>
+              <rect y="8" width="20" height="2" fill="#B22234"/>
+              <rect y="12" width="20" height="2" fill="#B22234"/>
+              <rect width="9" height="8" fill="#3C3B6E"/>
+              <circle cx="2.5" cy="2.5" r="0.6" fill="#FFFFFF"/>
+              <circle cx="5.5" cy="2.5" r="0.6" fill="#FFFFFF"/>
+              <circle cx="4" cy="4.2" r="0.6" fill="#FFFFFF"/>
+              <circle cx="2.5" cy="5.8" r="0.6" fill="#FFFFFF"/>
+              <circle cx="5.5" cy="5.8" r="0.6" fill="#FFFFFF"/>
+            </g>
+          </svg>
+        </div>
+
+        <span class="metrics-sep" aria-hidden="true"></span>
+
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-btn"
+          data-icon="moon"
+          title="Alternar para tema escuro"
+          aria-label="Alternar para tema escuro"
+        >🌙</button>
+      </div>
+    </header>
+
+    <section class="controls" aria-label="Pesquisa e filtros do catálogo">
+      <div class="controls-row">
+        <div class="search-wrap">
+          <svg class="search-icon" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true">
+            <circle cx="6.7" cy="6.7" r="4.5" fill="none" stroke="currentColor" stroke-width="1.7"/>
+            <path d="M10.2 10.2L14 14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+          </svg>
+          <input
+            type="search"
+            id="search-input"
+            class="search-input"
+            placeholder="Buscar por título, autor ou coautor..."
+            aria-label="Buscar por título, autor ou coautor"
+            autocomplete="off"
+          >
+          <button type="button" id="clear-search" class="clear-search-btn" hidden aria-label="Limpar pesquisa">×</button>
+        </div>
+
+        <select id="category-filter" class="filter-select" aria-label="Filtrar por categoria">
+          <option value="all">Todas as categorias</option>
+        </select>
+
+        <div class="lang-filter" role="group" aria-label="Filtrar por idioma">
+          <button type="button" class="lang-btn is-active" data-lang="all" aria-pressed="true">Todos</button>
+          <button type="button" class="lang-btn" data-lang="pt-BR" aria-pressed="false">Português</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">Inglês</button>
+        </div>
+
+        <button type="button" id="clear-all" class="clear-all-btn" hidden>Limpar filtros</button>
+      </div>
+
+      <div class="nav-row">
+        <details id="category-nav" class="category-nav">
+          <summary><span>Selecionar categoria</span></summary>
+          <ul id="category-nav-list" class="category-nav-list"></ul>
+        </details>
+        <span id="results-counter" class="results-counter" aria-live="polite" hidden></span>
+      </div>
+    </section>
+
+    <div id="catalog-status" class="status-box" role="status" hidden></div>
+    <div id="catalog-root" class="catalog-root"></div>
+
+    <hr class="footer-rule">
+    <footer class="site-footer">
+      <h3>Tech Library</h3>
+      <p class="footer-sub">Conhecimento organizado para a comunidade de tecnologia.</p>
+      <p class="footer-meta">
+        Iniciativa independente, de caráter educacional e sem fins lucrativos, criada para apoiar estudantes e profissionais de tecnologia em sua jornada de aprendizado.<br>
+        <a href="https://github.com/Smizmaul-ti/TechLibrary/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">MIT License</a> ·
+        <a href="https://github.com/Smizmaul-ti/TechLibrary/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">Contribuições</a> ·
+        <a href="https://github.com/Smizmaul-ti/TechLibrary/blob/main/COPYRIGHT.md" target="_blank" rel="noopener noreferrer">Direitos autorais</a> ·
+        <a href="https://github.com/Smizmaul-ti/TechLibrary/blob/main/THIRD_PARTY_NOTICES.md" target="_blank" rel="noopener noreferrer">Atribuições</a><br>
+        Desenvolvido e mantido por Lucas Smizmaul.
+      </p>
+    </footer>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
