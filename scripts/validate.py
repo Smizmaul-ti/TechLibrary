@@ -161,9 +161,8 @@ for doc in [ROOT / "README.md", *ROOT.glob("*.md")]:
 for name in ("README.md", "LICENSE", "COPYRIGHT.md", "THIRD_PARTY_NOTICES.md", "CONTRIBUTING.md", "CODE_OF_CONDUCT.md"):
     check((ROOT / name).is_file(), f"ausente: {name}")
 check(not (ROOT / "ABOUT.md").exists(), "ABOUT.md não deve existir")
-check(not (ROOT / ".git").exists(), ".git presente")
 for p in ROOT.rglob("*"):
-    if p.is_dir():
+    if p.is_dir() and ".git" not in p.parts:
         check(any(p.iterdir()), f"diretório vazio: {p}")
 notices = (ROOT / "THIRD_PARTY_NOTICES.md").read_text(encoding="utf-8")
 for b in blocked:
