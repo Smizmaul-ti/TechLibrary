@@ -1,0 +1,970 @@
+{
+  "schemaVersion": 1,
+  "status": "planned_not_published",
+  "tag": "books-v1",
+  "strategy": "one release with one immutable asset per eligible PDF",
+  "githubReleaseAssetLimitBytes": 2147483648,
+  "documentation": "https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases",
+  "assetCount": 104,
+  "totalBytes": 815011380,
+  "assets": [
+    {
+      "bookId": "a-regra-e-nao-ter-regras-a-netflix-e-a-cultura-da-reinvencao",
+      "title": "A Regra é Não Ter Regras - A Netflix e a Cultura da Reinvenção",
+      "localPath": "books/a-regra-e-nao-ter-regras-a-netflix-e-a-cultura-da-reinvencao.pdf",
+      "assetName": "a-regra-e-nao-ter-regras-a-netflix-e-a-cultura-da-reinvencao.pdf",
+      "sizeBytes": 2520865,
+      "sha256": "cff3352f8a0077d0f1bbbd29a567355210a7efae206ff524365cae58bede6b0b",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/a-regra-e-nao-ter-regras-a-netflix-e-a-cultura-da-reinvencao.pdf"
+    },
+    {
+      "bookId": "a-startup-enxuta",
+      "title": "A Startup Enxuta",
+      "localPath": "books/a-startup-enxuta.pdf",
+      "assetName": "a-startup-enxuta.pdf",
+      "sizeBytes": 1713785,
+      "sha256": "e048435a8accb63282db8a6fbf33fd74990939d8cb980b70b02cf8f52b80c1c5",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/a-startup-enxuta.pdf"
+    },
+    {
+      "bookId": "a-web-mobile-programe-para-um-mundo-de-muitos-dispositivos",
+      "title": "A Web Mobile - Programe para um Mundo de Muitos Dispositivos",
+      "localPath": "books/a-web-mobile-programe-para-um-mundo-de-muitos-dispositivos.pdf",
+      "assetName": "a-web-mobile-programe-para-um-mundo-de-muitos-dispositivos.pdf",
+      "sizeBytes": 4558905,
+      "sha256": "7bd3574858e995601b44193e44a7397a94bf1be0de4e0c753a02c7dd83f98af0",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/a-web-mobile-programe-para-um-mundo-de-muitos-dispositivos.pdf"
+    },
+    {
+      "bookId": "a-arte-de-dar-feedback-um-guia-acima-da-media-hbr-motive-sua-equipe-melhore-a-comunicacao-estabeleca-objetivos",
+      "title": "A arte de dar feedback (Um guia acima da média - HBR) - Motive sua equipe. Melhore a comunicação. Estabeleça objetivos claros.",
+      "localPath": "books/a-arte-de-dar-feedback-um-guia-acima-da-media-hbr-motive-sua-equipe-melhore-a-comunicacao-estabeleca-objetivos.pdf",
+      "assetName": "a-arte-de-dar-feedback-um-guia-acima-da-media-hbr-motive-sua-equipe-melhore-a-comunicacao-estabeleca-objetivos.pdf",
+      "sizeBytes": 1712652,
+      "sha256": "c3ff981aa88270f4cccf4729aba23ff672bfead5dee52f2f402c589b5de77861",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/a-arte-de-dar-feedback-um-guia-acima-da-media-hbr-motive-sua-equipe-melhore-a-comunicacao-estabeleca-objetivos.pdf"
+    },
+    {
+      "bookId": "a-jornada-do-empreendedor-o-heroi-da-nossa-era",
+      "title": "A jornada do empreendedor - O herói da nossa Era",
+      "localPath": "books/a-jornada-do-empreendedor-o-heroi-da-nossa-era.pdf",
+      "assetName": "a-jornada-do-empreendedor-o-heroi-da-nossa-era.pdf",
+      "sizeBytes": 9396280,
+      "sha256": "f84d84e08a12115c6285e136e8b1f02c1a91a67477064ea48e1426130e8236c0",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/a-jornada-do-empreendedor-o-heroi-da-nossa-era.pdf"
+    },
+    {
+      "bookId": "aws-certified-cloud-practitioner-exam",
+      "title": "AWS Certified Cloud Practitioner Exam",
+      "localPath": "books/aws-certified-cloud-practitioner-exam.pdf",
+      "assetName": "aws-certified-cloud-practitioner-exam.pdf",
+      "sizeBytes": 10638844,
+      "sha256": "0925a64904190b55827aab3b8d078be1b2baa545ddac52f7b69a2771079454bc",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/aws-certified-cloud-practitioner-exam.pdf"
+    },
+    {
+      "bookId": "aws-certified-devops-engineer-professional-certification-and-beyond",
+      "title": "AWS Certified DevOps Engineer - Professional Certification and Beyond",
+      "localPath": "books/aws-certified-devops-engineer-professional-certification-and-beyond.pdf",
+      "assetName": "aws-certified-devops-engineer-professional-certification-and-beyond.pdf",
+      "sizeBytes": 15438102,
+      "sha256": "f37227f6ca798a1a98f3a7648430a3afef04a6923afdeea9bcee0ed708fa8fdb",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/aws-certified-devops-engineer-professional-certification-and-beyond.pdf"
+    },
+    {
+      "bookId": "aws-certified-devops-professional-engineer",
+      "title": "AWS Certified DevOps Professional Engineer",
+      "localPath": "books/aws-certified-devops-professional-engineer.pdf",
+      "assetName": "aws-certified-devops-professional-engineer.pdf",
+      "sizeBytes": 11833130,
+      "sha256": "b5293b7158ab462ff573bbc75ab5072220ff298fd55a0e08011a20d97b6c7ac5",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/aws-certified-devops-professional-engineer.pdf"
+    },
+    {
+      "bookId": "aws-certified-developer-associate-exam",
+      "title": "AWS Certified Developer Associate Exam",
+      "localPath": "books/aws-certified-developer-associate-exam.pdf",
+      "assetName": "aws-certified-developer-associate-exam.pdf",
+      "sizeBytes": 17815565,
+      "sha256": "32fab43b60b56229f52afb3f424a5eecdb5fa7016aa197b5251fea9b53fd3a69",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/aws-certified-developer-associate-exam.pdf"
+    },
+    {
+      "bookId": "aws-certified-security-specialty-exam",
+      "title": "AWS Certified Security Specialty Exam",
+      "localPath": "books/aws-certified-security-specialty-exam.pdf",
+      "assetName": "aws-certified-security-specialty-exam.pdf",
+      "sizeBytes": 12452593,
+      "sha256": "f80b501aaca7cfcdf9ead04f6765cc170f2f70fe9e0d443dd21f77b6d3d0ea1b",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/aws-certified-security-specialty-exam.pdf"
+    },
+    {
+      "bookId": "aws-certified-solutions-architect-associate-saa-c03",
+      "title": "AWS Certified Solutions Architect Associate SAA-C03",
+      "localPath": "books/aws-certified-solutions-architect-associate-saa-c03.pdf",
+      "assetName": "aws-certified-solutions-architect-associate-saa-c03.pdf",
+      "sizeBytes": 17180507,
+      "sha256": "efbdf1c426f9d14733be9ac2bb9f81a01080210ba0e50702fe37ab740fadb8e1",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/aws-certified-solutions-architect-associate-saa-c03.pdf"
+    },
+    {
+      "bookId": "aws-certified-solutions-architect-professional",
+      "title": "AWS Certified Solutions Architect Professional",
+      "localPath": "books/aws-certified-solutions-architect-professional.pdf",
+      "assetName": "aws-certified-solutions-architect-professional.pdf",
+      "sizeBytes": 7611447,
+      "sha256": "767ac6d13238923744f86eb27e49f6787dfc95f329a483578aca2ef74e7952d5",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/aws-certified-solutions-architect-professional.pdf"
+    },
+    {
+      "bookId": "aws-certified-sysops-administrator-associate-version-2",
+      "title": "AWS Certified SysOps Administrator Associate Version 2",
+      "localPath": "books/aws-certified-sysops-administrator-associate-version-2.pdf",
+      "assetName": "aws-certified-sysops-administrator-associate-version-2.pdf",
+      "sizeBytes": 20461293,
+      "sha256": "39edfd1bbc55eb1dcb763f3f707463cae6717e3983b19b6745913533ff41d177",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/aws-certified-sysops-administrator-associate-version-2.pdf"
+    },
+    {
+      "bookId": "aws-for-beginners-the-ultimate-guide-to-the-fundamentals-of-aws",
+      "title": "AWS For Beginners - The ultimate guide to the fundamentals of aws",
+      "localPath": "books/aws-for-beginners-the-ultimate-guide-to-the-fundamentals-of-aws.pdf",
+      "assetName": "aws-for-beginners-the-ultimate-guide-to-the-fundamentals-of-aws.pdf",
+      "sizeBytes": 8300253,
+      "sha256": "8c6d31fe0c8c21fb12b1d3c748a38a36153a903444d806b427f338e756b3b536",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/aws-for-beginners-the-ultimate-guide-to-the-fundamentals-of-aws.pdf"
+    },
+    {
+      "bookId": "aws-for-non-engineers",
+      "title": "AWS for Non-Engineers",
+      "localPath": "books/aws-for-non-engineers.pdf",
+      "assetName": "aws-for-non-engineers.pdf",
+      "sizeBytes": 10923125,
+      "sha256": "c962ebd2e0489fe3d69d20403ba9d31eb2a5770992eb5ed47c02c28e9e5260e8",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/aws-for-non-engineers.pdf"
+    },
+    {
+      "bookId": "agile-desenvolvimento-de-software-com-entregas-frequentes-e-foco-no-valor-de-negocio",
+      "title": "Agile - Desenvolvimento de Software com Entregas Frequentes e Foco no Valor de Negócio",
+      "localPath": "books/agile-desenvolvimento-de-software-com-entregas-frequentes-e-foco-no-valor-de-negocio.pdf",
+      "assetName": "agile-desenvolvimento-de-software-com-entregas-frequentes-e-foco-no-valor-de-negocio.pdf",
+      "sizeBytes": 2052729,
+      "sha256": "8c2ecf4b91f9cffd1f2eb24e713e13900f7b506dbc408814b5f107920c0866ad",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/agile-desenvolvimento-de-software-com-entregas-frequentes-e-foco-no-valor-de-negocio.pdf"
+    },
+    {
+      "bookId": "agile-estimating-and-planning",
+      "title": "Agile Estimating and Planning",
+      "localPath": "books/agile-estimating-and-planning.pdf",
+      "assetName": "agile-estimating-and-planning.pdf",
+      "sizeBytes": 2246034,
+      "sha256": "a165550b2b70d6853a3334004ad2745bcb5ab7958a36337bd14fd1103d8c0d58",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/agile-estimating-and-planning.pdf"
+    },
+    {
+      "bookId": "agile-project-management-with-scrum",
+      "title": "Agile Project Management with Scrum",
+      "localPath": "books/agile-project-management-with-scrum.pdf",
+      "assetName": "agile-project-management-with-scrum.pdf",
+      "sizeBytes": 9629192,
+      "sha256": "52ec6d7fe4e53d2cb1528934bedd76b30d3b2004c29a1e7c52e4ae1f8296dcd0",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/agile-project-management-with-scrum.pdf"
+    },
+    {
+      "bookId": "agile-retrospectives-making-good-teams-great-pragmatic-programmers",
+      "title": "Agile Retrospectives: Making Good Teams Great",
+      "localPath": "books/agile-retrospectives-making-good-teams-great-pragmatic-programmers.pdf",
+      "assetName": "agile-retrospectives-making-good-teams-great-pragmatic-programmers.pdf",
+      "sizeBytes": 1375976,
+      "sha256": "d00b12cbec7390945c004ce98b007a53c913633ef6acdc3d388f9116806f6961",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/agile-retrospectives-making-good-teams-great-pragmatic-programmers.pdf"
+    },
+    {
+      "bookId": "algoritmos-teoria-e-pratica",
+      "title": "Algoritmos: teoria e prática",
+      "localPath": "books/algoritmos-teoria-e-pratica.pdf",
+      "assetName": "algoritmos-teoria-e-pratica.pdf",
+      "sizeBytes": 66474989,
+      "sha256": "28a8fd6927661ad99d22530f22724544d3e6957f5e5dfbcdc80087bb528b6b1b",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/algoritmos-teoria-e-pratica.pdf"
+    },
+    {
+      "bookId": "amazon-aws-descomplicando-a-computacao-na-nuvem",
+      "title": "Amazon AWS - Descomplicando a computação na nuvem",
+      "localPath": "books/amazon-aws-descomplicando-a-computacao-na-nuvem.pdf",
+      "assetName": "amazon-aws-descomplicando-a-computacao-na-nuvem.pdf",
+      "sizeBytes": 9270340,
+      "sha256": "f1a438f8fa6b3b6ec6fbf95610243ce3bb0af8c928cb39b0d432c89c7f3147f8",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/amazon-aws-descomplicando-a-computacao-na-nuvem.pdf"
+    },
+    {
+      "bookId": "aplicacoes-web-real-time-com-node-js",
+      "title": "Aplicações web real-time com Node.js",
+      "localPath": "books/aplicacoes-web-real-time-com-node-js.pdf",
+      "assetName": "aplicacoes-web-real-time-com-node-js.pdf",
+      "sizeBytes": 2430778,
+      "sha256": "59531e11cfeae2e6a6c0635181cdab052b7c3e860bb84239b0ebdc27e40b42af",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/aplicacoes-web-real-time-com-node-js.pdf"
+    },
+    {
+      "bookId": "apprenticeship-patterns-guidance-for-the-aspiring-software-craftsman",
+      "title": "Apprenticeship Patterns - Guidance for the Aspiring Software Craftsman",
+      "localPath": "books/apprenticeship-patterns-guidance-for-the-aspiring-software-craftsman.pdf",
+      "assetName": "apprenticeship-patterns-guidance-for-the-aspiring-software-craftsman.pdf",
+      "sizeBytes": 2899311,
+      "sha256": "5576c8eaf82ae5515b0d53c93a3567a239870e3281a5ac2d9cd88a60bfffba90",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/apprenticeship-patterns-guidance-for-the-aspiring-software-craftsman.pdf"
+    },
+    {
+      "bookId": "arquitetura-limpa-o-guia-do-artesao-para-estrutura-e-design-de-software",
+      "title": "Arquitetura Limpa - O Guia do Artesão para Estrutura e Design de Software",
+      "localPath": "books/arquitetura-limpa-o-guia-do-artesao-para-estrutura-e-design-de-software.pdf",
+      "assetName": "arquitetura-limpa-o-guia-do-artesao-para-estrutura-e-design-de-software.pdf",
+      "sizeBytes": 6973658,
+      "sha256": "80522beebde04d4866b1ae08d18abba6c6db749e456216f93f6bc48b0ecd01f1",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/arquitetura-limpa-o-guia-do-artesao-para-estrutura-e-design-de-software.pdf"
+    },
+    {
+      "bookId": "azure-coloque-suas-plataformas-e-servicos-no-cloud",
+      "title": "Azure - Coloque suas plataformas e serviços no cloud",
+      "localPath": "books/azure-coloque-suas-plataformas-e-servicos-no-cloud.pdf",
+      "assetName": "azure-coloque-suas-plataformas-e-servicos-no-cloud.pdf",
+      "sizeBytes": 8916850,
+      "sha256": "98a867e61084f7a7b84eeafd3a6c01b0cebfed4d7232c23a183ee82c21b7a61a",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/azure-coloque-suas-plataformas-e-servicos-no-cloud.pdf"
+    },
+    {
+      "bookId": "business-intelligence-implementar-do-jeito-certo-e-a-custo-zero",
+      "title": "Business Intelligence - Implementar do jeito certo e a custo zero",
+      "localPath": "books/business-intelligence-implementar-do-jeito-certo-e-a-custo-zero.pdf",
+      "assetName": "business-intelligence-implementar-do-jeito-certo-e-a-custo-zero.pdf",
+      "sizeBytes": 8160147,
+      "sha256": "628e39113e06aa154ff8f6569bd14dac2b9d083e500f61ae1c660018d26474ef",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/business-intelligence-implementar-do-jeito-certo-e-a-custo-zero.pdf"
+    },
+    {
+      "bookId": "but-how-do-it-know-the-basic-principles-of-computers-for-everyone",
+      "title": "But How Do It Know? The Basic Principles of Computers for Everyone",
+      "localPath": "books/but-how-do-it-know-the-basic-principles-of-computers-for-everyone.pdf",
+      "assetName": "but-how-do-it-know-the-basic-principles-of-computers-for-everyone.pdf",
+      "sizeBytes": 2505559,
+      "sha256": "b0e6d9a659b68178aa905f0df0d731aeaa3c6ce8b83155a3434735c1cbb68712",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/but-how-do-it-know-the-basic-principles-of-computers-for-everyone.pdf"
+    },
+    {
+      "bookId": "caixa-de-ferramentas-devops-um-guia-para-construcao-administracao-e-arquitetura-de-sistemas-modernos",
+      "title": "Caixa de Ferramentas DevOps - Um Guia para Construção, Administração e Arquitetura de Sistemas Modernos",
+      "localPath": "books/caixa-de-ferramentas-devops-um-guia-para-construcao-administracao-e-arquitetura-de-sistemas-modernos.pdf",
+      "assetName": "caixa-de-ferramentas-devops-um-guia-para-construcao-administracao-e-arquitetura-de-sistemas-modernos.pdf",
+      "sizeBytes": 1823170,
+      "sha256": "ed6b2ec0661aa430110bb52733af96a744fd51d45e5c3575584599798eb74482",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/caixa-de-ferramentas-devops-um-guia-para-construcao-administracao-e-arquitetura-de-sistemas-modernos.pdf"
+    },
+    {
+      "bookId": "canivete-suico-do-desenvolvedor-node",
+      "title": "O canivete suíço do desenvolvedor Node",
+      "localPath": "books/canivete-suico-do-desenvolvedor-node.pdf",
+      "assetName": "canivete-suico-do-desenvolvedor-node.pdf",
+      "sizeBytes": 1548722,
+      "sha256": "7a76b5fc5f5cd6173ca7e1d0ec63a00f0e3fcd9766f9582cfacecf14efa5cf10",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/canivete-suico-do-desenvolvedor-node.pdf"
+    },
+    {
+      "bookId": "clean-agile-back-to-basics",
+      "title": "Clean Agile: Back to Basics",
+      "localPath": "books/clean-agile-back-to-basics.pdf",
+      "assetName": "clean-agile-back-to-basics.pdf",
+      "sizeBytes": 2839427,
+      "sha256": "05147cfa9052124631cebc8d4caf13ab686a89356e38f95ea502b89ba601f5ec",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/clean-agile-back-to-basics.pdf"
+    },
+    {
+      "bookId": "clean-coder-the-a-code-of-conduct-for-professional-programmers",
+      "title": "The Clean Coder: A Code of Conduct for Professional Programmers",
+      "localPath": "books/clean-coder-the-a-code-of-conduct-for-professional-programmers.pdf",
+      "assetName": "clean-coder-the-a-code-of-conduct-for-professional-programmers.pdf",
+      "sizeBytes": 4361807,
+      "sha256": "41453a51ddcfc68484152885e39dd565f458dec9ec1d40da37e578f48d53b246",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/clean-coder-the-a-code-of-conduct-for-professional-programmers.pdf"
+    },
+    {
+      "bookId": "coaching-agile-teams-a-companion-for-scrummasters-agile-coaches-and-project-managers-in-transition",
+      "title": "Coaching Agile Teams - A Companion for ScrumMasters, Agile Coaches, and Project Managers in Transition",
+      "localPath": "books/coaching-agile-teams-a-companion-for-scrummasters-agile-coaches-and-project-managers-in-transition.pdf",
+      "assetName": "coaching-agile-teams-a-companion-for-scrummasters-agile-coaches-and-project-managers-in-transition.pdf",
+      "sizeBytes": 9994930,
+      "sha256": "2c17350de7dc496f27c0241e1a7eb057a9ca8a5b1b49da2607f7390e4aba6f9c",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/coaching-agile-teams-a-companion-for-scrummasters-agile-coaches-and-project-managers-in-transition.pdf"
+    },
+    {
+      "bookId": "comecando-com-o-linux-comandos-servicos-e-administracao",
+      "title": "Começando com o Linux - Comandos, serviços e administração",
+      "localPath": "books/comecando-com-o-linux-comandos-servicos-e-administracao.pdf",
+      "assetName": "comecando-com-o-linux-comandos-servicos-e-administracao.pdf",
+      "sizeBytes": 4462098,
+      "sha256": "5460262569a2a1b8fed570f12e0b3be3e7407d08681054879d940290f52235c3",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/comecando-com-o-linux-comandos-servicos-e-administracao.pdf"
+    },
+    {
+      "bookId": "como-melhorar-o-desempenho-da-sua-equipe-de-desenvolvimento",
+      "title": "Como Melhorar o Desempenho da Sua Equipe de Desenvolvimento",
+      "localPath": "books/como-melhorar-o-desempenho-da-sua-equipe-de-desenvolvimento.pdf",
+      "assetName": "como-melhorar-o-desempenho-da-sua-equipe-de-desenvolvimento.pdf",
+      "sizeBytes": 1336439,
+      "sha256": "e9ca54e79266845383c28b03aebd8e2eba68b89d13275c4164c96f35b19ebae7",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/como-melhorar-o-desempenho-da-sua-equipe-de-desenvolvimento.pdf"
+    },
+    {
+      "bookId": "como-mentir-com-estatistica",
+      "title": "Como mentir com estatística",
+      "localPath": "books/como-mentir-com-estatistica.pdf",
+      "assetName": "como-mentir-com-estatistica.pdf",
+      "sizeBytes": 4391744,
+      "sha256": "7d080730cecb72f757b70ac0002a079f21980b356ab6d4757e494c0da67546f4",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/como-mentir-com-estatistica.pdf"
+    },
+    {
+      "bookId": "como-ser-um-programador-melhor-um-manual-para-programadores-que-se-importam-com-codigo",
+      "title": "Como ser um Programador Melhor - um Manual Para Programadores que se Importam com Código",
+      "localPath": "books/como-ser-um-programador-melhor-um-manual-para-programadores-que-se-importam-com-codigo.pdf",
+      "assetName": "como-ser-um-programador-melhor-um-manual-para-programadores-que-se-importam-com-codigo.pdf",
+      "sizeBytes": 7388377,
+      "sha256": "2d2ae923c824c2790847ebad233a875e33cf480a4616f4c0c2d88421e16a8f61",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/como-ser-um-programador-melhor-um-manual-para-programadores-que-se-importam-com-codigo.pdf"
+    },
+    {
+      "bookId": "comunicacao-de-dados-e-redes-de-computadores",
+      "title": "Comunicação de Dados e Redes de Computadores",
+      "localPath": "books/comunicacao-de-dados-e-redes-de-computadores.pdf",
+      "assetName": "comunicacao-de-dados-e-redes-de-computadores.pdf",
+      "sizeBytes": 18583011,
+      "sha256": "73df7c2ac85fc2b4de380398bd1b3c6b0e921bfcd81156362b24ab290d7691ff",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/comunicacao-de-dados-e-redes-de-computadores.pdf"
+    },
+    {
+      "bookId": "construindo-api-rest-com-node-js",
+      "title": "Construindo APIs REST com Node.js",
+      "localPath": "books/construindo-api-rest-com-node-js.pdf",
+      "assetName": "construindo-api-rest-com-node-js.pdf",
+      "sizeBytes": 8846139,
+      "sha256": "894da417a7e8573786c658962ded1d972af5837989576ea741ce08e359cfcdc9",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/construindo-api-rest-com-node-js.pdf"
+    },
+    {
+      "bookId": "containers-com-docker-do-desenvolvimento-a-producao",
+      "title": "Containers com Docker - Do desenvolvimento à produção",
+      "localPath": "books/containers-com-docker-do-desenvolvimento-a-producao.pdf",
+      "assetName": "containers-com-docker-do-desenvolvimento-a-producao.pdf",
+      "sizeBytes": 7479651,
+      "sha256": "b4d081041f773c876f1dd40b7409a5061b58e03eaf01100b71ed0628df5bcdb7",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/containers-com-docker-do-desenvolvimento-a-producao.pdf"
+    },
+    {
+      "bookId": "controlando-versoes-com-git-e-github",
+      "title": "Controlando Versões com Git e GitHub",
+      "localPath": "books/controlando-versoes-com-git-e-github.pdf",
+      "assetName": "controlando-versoes-com-git-e-github.pdf",
+      "sizeBytes": 2000052,
+      "sha256": "a439e7f2ad11ddee2542f4c339ceec4f298dc38847197c64ec631c8383960dbb",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/controlando-versoes-com-git-e-github.pdf"
+    },
+    {
+      "bookId": "cracking-the-coding-interview-189-programming-questions-and-solutions",
+      "title": "Cracking the Coding Interview - 189 Programming Questions and Solutions",
+      "localPath": "books/cracking-the-coding-interview-189-programming-questions-and-solutions.pdf",
+      "assetName": "cracking-the-coding-interview-189-programming-questions-and-solutions.pdf",
+      "sizeBytes": 7191797,
+      "sha256": "99c469a5c51eadd2890f5a98f6f30c55db90e95b51b27ee0eefc5c8101e536c8",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/cracking-the-coding-interview-189-programming-questions-and-solutions.pdf"
+    },
+    {
+      "bookId": "crystal-clear-a-human-powered-methodology-for-small-teams",
+      "title": "Crystal Clear - A Human-Powered Methodology for Small Teams",
+      "localPath": "books/crystal-clear-a-human-powered-methodology-for-small-teams.pdf",
+      "assetName": "crystal-clear-a-human-powered-methodology-for-small-teams.pdf",
+      "sizeBytes": 9027585,
+      "sha256": "97d135ce0e482d15e62d344828c9785e7df4cc1ec663e898f686b16533d338e0",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/crystal-clear-a-human-powered-methodology-for-small-teams.pdf"
+    },
+    {
+      "bookId": "codigo-limpo-habilidades-praticas-do-agile-software",
+      "title": "Código limpo - Habilidades práticas do Agile Software",
+      "localPath": "books/codigo-limpo-habilidades-praticas-do-agile-software.pdf",
+      "assetName": "codigo-limpo-habilidades-praticas-do-agile-software.pdf",
+      "sizeBytes": 68267552,
+      "sha256": "110751b096289f99a904ca2a9486e6afb81eeda23e155d822dbba10bf4f84177",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/codigo-limpo-habilidades-praticas-do-agile-software.pdf"
+    },
+    {
+      "bookId": "dsl-quebre-a-barreira-entre-desenvolvimento-e-negocios",
+      "title": "DSL - Quebre a barreira entre desenvolvimento e negócios",
+      "localPath": "books/dsl-quebre-a-barreira-entre-desenvolvimento-e-negocios.pdf",
+      "assetName": "dsl-quebre-a-barreira-entre-desenvolvimento-e-negocios.pdf",
+      "sizeBytes": 982355,
+      "sha256": "e9b3efec449054af0aaa37253b1f6027006d943613fb4ae6b62a4effa821e53e",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/dsl-quebre-a-barreira-entre-desenvolvimento-e-negocios.pdf"
+    },
+    {
+      "bookId": "desconstruindo-a-web-as-tecnologias-por-tras-de-uma-requisicao",
+      "title": "Desconstruindo a Web - As Tecnologias por Trás de uma Requisição",
+      "localPath": "books/desconstruindo-a-web-as-tecnologias-por-tras-de-uma-requisicao.pdf",
+      "assetName": "desconstruindo-a-web-as-tecnologias-por-tras-de-uma-requisicao.pdf",
+      "sizeBytes": 12244060,
+      "sha256": "01583298148667d94af8c87d62ea535374a1fa5cc02cbf9001749d017e8764d9",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/desconstruindo-a-web-as-tecnologias-por-tras-de-uma-requisicao.pdf"
+    },
+    {
+      "bookId": "devops-na-pratica-entrega-de-software-confiavel-e-automatizada",
+      "title": "DevOps na Prática - Entrega de Software Confiável e Automatizada",
+      "localPath": "books/devops-na-pratica-entrega-de-software-confiavel-e-automatizada.pdf",
+      "assetName": "devops-na-pratica-entrega-de-software-confiavel-e-automatizada.pdf",
+      "sizeBytes": 2075533,
+      "sha256": "1eb523d2d73741109e315eb9b0c67e469202e59c75999cfb57816a06a4268360",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/devops-na-pratica-entrega-de-software-confiavel-e-automatizada.pdf"
+    },
+    {
+      "bookId": "direto-ao-ponto-criando-produtos-de-forma-enxuta",
+      "title": "Direto ao Ponto - Criando produtos de forma enxuta",
+      "localPath": "books/direto-ao-ponto-criando-produtos-de-forma-enxuta.pdf",
+      "assetName": "direto-ao-ponto-criando-produtos-de-forma-enxuta.pdf",
+      "sizeBytes": 4111630,
+      "sha256": "2217fd591cc6f9108f45f7584d453b9f6ed982a3dd0d992d3f52779089fd59d5",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/direto-ao-ponto-criando-produtos-de-forma-enxuta.pdf"
+    },
+    {
+      "bookId": "domain-driven-design-rapido",
+      "title": "Domain Driven Design Rapido",
+      "localPath": "books/domain-driven-design-rapido.pdf",
+      "assetName": "domain-driven-design-rapido.pdf",
+      "sizeBytes": 1214654,
+      "sha256": "960c45f02e983dea645dbfc96dce090bc039afa67dbe814f6bfc66854a101278",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/domain-driven-design-rapido.pdf"
+    },
+    {
+      "bookId": "domain-driven-design-referencia-sumario-de-padroes-e-definicoes",
+      "title": "Domain-Driven Design Referência - Sumário de Padrões e Definições",
+      "localPath": "books/domain-driven-design-referencia-sumario-de-padroes-e-definicoes.pdf",
+      "assetName": "domain-driven-design-referencia-sumario-de-padroes-e-definicoes.pdf",
+      "sizeBytes": 383907,
+      "sha256": "e60627c96c848f8c4b70605cc0356d0f4444659e8630afd97d6b561d22fad512",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/domain-driven-design-referencia-sumario-de-padroes-e-definicoes.pdf"
+    },
+    {
+      "bookId": "entendendo-algoritmos-um-guia-ilustrado-para-programadores-e-outros-curiosos",
+      "title": "Entendendo Algoritmos - Um Guia Ilustrado Para Programadores e Outros Curiosos",
+      "localPath": "books/entendendo-algoritmos-um-guia-ilustrado-para-programadores-e-outros-curiosos.pdf",
+      "assetName": "entendendo-algoritmos-um-guia-ilustrado-para-programadores-e-outros-curiosos.pdf",
+      "sizeBytes": 12459232,
+      "sha256": "efe7dc11cd55b1e9b786d2d031f5e733e6e0d3d6673a1a7c7b5c65919a390c2d",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/entendendo-algoritmos-um-guia-ilustrado-para-programadores-e-outros-curiosos.pdf"
+    },
+    {
+      "bookId": "entrega-continua-como-entregar-software-de-forma-rapida-e-confiavel",
+      "title": "Entrega contínua: como entregar software de forma rápida e confiável",
+      "localPath": "books/entrega-continua-como-entregar-software-de-forma-rapida-e-confiavel.pdf",
+      "assetName": "entrega-continua-como-entregar-software-de-forma-rapida-e-confiavel.pdf",
+      "sizeBytes": 10444281,
+      "sha256": "365c580a2dc0b780fbfd40c5f5465e37270d1ccc1b4bbcf9f2ede32ba785b520",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/entrega-continua-como-entregar-software-de-forma-rapida-e-confiavel.pdf"
+    },
+    {
+      "bookId": "entrega-continua-em-android-como-automatizar-a-distribuicao-de-apps",
+      "title": "Entrega contínua em Android - Como automatizar a distribuição de apps",
+      "localPath": "books/entrega-continua-em-android-como-automatizar-a-distribuicao-de-apps.pdf",
+      "assetName": "entrega-continua-em-android-como-automatizar-a-distribuicao-de-apps.pdf",
+      "sizeBytes": 7971971,
+      "sha256": "1e47ca3727c264cf0c915d42d916bebd6608332ad85eb28598d6513b1633cc5e",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/entrega-continua-em-android-como-automatizar-a-distribuicao-de-apps.pdf"
+    },
+    {
+      "bookId": "estatistica-o-que-e-para-que-serve-como-funciona",
+      "title": "Estatística: o que é, para que serve, como funciona",
+      "localPath": "books/estatistica-o-que-e-para-que-serve-como-funciona.pdf",
+      "assetName": "estatistica-o-que-e-para-que-serve-como-funciona.pdf",
+      "sizeBytes": 3018839,
+      "sha256": "006746a06f579b406e4a627a3be117c0ba6ce8baeb3fb266003f22d6a0833234",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/estatistica-o-que-e-para-que-serve-como-funciona.pdf"
+    },
+    {
+      "bookId": "expressoes-regulares-uma-abordagem-divertida",
+      "title": "Expressões regulares: uma abordagem divertida",
+      "localPath": "books/expressoes-regulares-uma-abordagem-divertida.pdf",
+      "assetName": "expressoes-regulares-uma-abordagem-divertida.pdf",
+      "sizeBytes": 4011573,
+      "sha256": "f383d63f1c6c7cc8cf048ea3c83b5a63e0d50d44a8d9d4123ff0a9ea8d14d18a",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/expressoes-regulares-uma-abordagem-divertida.pdf"
+    },
+    {
+      "bookId": "fragmentos-de-um-programador-artigos-e-insights-da-carreira-de-um-profissional",
+      "title": "Fragmentos de um programador - Artigos e insights da carreira de um profissional",
+      "localPath": "books/fragmentos-de-um-programador-artigos-e-insights-da-carreira-de-um-profissional.pdf",
+      "assetName": "fragmentos-de-um-programador-artigos-e-insights-da-carreira-de-um-profissional.pdf",
+      "sizeBytes": 4107917,
+      "sha256": "f81b40640242427cafa31ba4d661a50757777865cf4655fa4aa6b067babbf611",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/fragmentos-de-um-programador-artigos-e-insights-da-carreira-de-um-profissional.pdf"
+    },
+    {
+      "bookId": "gestao-de-produtos-como-aumentar-as-chances-de-sucesso-do-seu-software",
+      "title": "Gestão de produtos - Como aumentar as chances de sucesso do seu software",
+      "localPath": "books/gestao-de-produtos-como-aumentar-as-chances-de-sucesso-do-seu-software.pdf",
+      "assetName": "gestao-de-produtos-como-aumentar-as-chances-de-sucesso-do-seu-software.pdf",
+      "sizeBytes": 3720902,
+      "sha256": "e5d9023051f1fc5186818304d15f4cde4f854eb1844dfa67f23d2fdb49441b09",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/gestao-de-produtos-como-aumentar-as-chances-de-sucesso-do-seu-software.pdf"
+    },
+    {
+      "bookId": "google-android-crie-aplicacoes-para-celulares-e-tablets",
+      "title": "Google Android - crie aplicações para celulares e tablets",
+      "localPath": "books/google-android-crie-aplicacoes-para-celulares-e-tablets.pdf",
+      "assetName": "google-android-crie-aplicacoes-para-celulares-e-tablets.pdf",
+      "sizeBytes": 4666739,
+      "sha256": "9d51f3b712eb29574f481cf572b9db2255f05996985f594c1cf14f0613dbb65f",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/google-android-crie-aplicacoes-para-celulares-e-tablets.pdf"
+    },
+    {
+      "bookId": "guia-da-startup-como-startups-e-empresas-estabelecidas-podem-criar-produtos-web-rentaveis",
+      "title": "Guia da Startup - Como Startups e Empresas Estabelecidas Podem Criar Produtos Web Rentáveis",
+      "localPath": "books/guia-da-startup-como-startups-e-empresas-estabelecidas-podem-criar-produtos-web-rentaveis.pdf",
+      "assetName": "guia-da-startup-como-startups-e-empresas-estabelecidas-podem-criar-produtos-web-rentaveis.pdf",
+      "sizeBytes": 5505074,
+      "sha256": "fd38dc27c571529df0ac32dc11842f39df93e690ea93ae021951619c2e6447bb",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/guia-da-startup-como-startups-e-empresas-estabelecidas-podem-criar-produtos-web-rentaveis.pdf"
+    },
+    {
+      "bookId": "guia-do-mestre-programador-pensando-como-pirata-evoluindo-como-jedi",
+      "title": "Guia do Mestre Programador - Pensando como pirata, evoluindo como jedi",
+      "localPath": "books/guia-do-mestre-programador-pensando-como-pirata-evoluindo-como-jedi.pdf",
+      "assetName": "guia-do-mestre-programador-pensando-como-pirata-evoluindo-como-jedi.pdf",
+      "sizeBytes": 2028847,
+      "sha256": "2a94cba0ef6e1cdac5b0c1a77c77821fbdaefc07cffa60b6e55c4c058ae2672d",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/guia-do-mestre-programador-pensando-como-pirata-evoluindo-como-jedi.pdf"
+    },
+    {
+      "bookId": "guia-pratico-de-typescript-melhore-suas-aplicacoes-javascript",
+      "title": "Guia prático de TypeScript - Melhore suas aplicações JavaScript",
+      "localPath": "books/guia-pratico-de-typescript-melhore-suas-aplicacoes-javascript.pdf",
+      "assetName": "guia-pratico-de-typescript-melhore-suas-aplicacoes-javascript.pdf",
+      "sizeBytes": 1666957,
+      "sha256": "ce2ca65f4c40e221055d1d02b69a64ec7c178dde7245a9272d31b52903974a9f",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/guia-pratico-de-typescript-melhore-suas-aplicacoes-javascript.pdf"
+    },
+    {
+      "bookId": "guia-pratico-do-servidor-linux-administracao-linux-para-iniciantes",
+      "title": "Guia prático do servidor Linux - Administração Linux para iniciantes",
+      "localPath": "books/guia-pratico-do-servidor-linux-administracao-linux-para-iniciantes.pdf",
+      "assetName": "guia-pratico-do-servidor-linux-administracao-linux-para-iniciantes.pdf",
+      "sizeBytes": 654720,
+      "sha256": "26dd563f2055b092f9ccf66349646088976f51de8506cb59f332249aa27b3f16",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/guia-pratico-do-servidor-linux-administracao-linux-para-iniciantes.pdf"
+    },
+    {
+      "bookId": "html5-e-css3-domine-a-web-do-futuro",
+      "title": "HTML5 e CSS3 - domine a web do futuro",
+      "localPath": "books/html5-e-css3-domine-a-web-do-futuro.pdf",
+      "assetName": "html5-e-css3-domine-a-web-do-futuro.pdf",
+      "sizeBytes": 6792233,
+      "sha256": "dea3a689719534709ea9eac0dd790cab8503fd2c30e13bb53b7852cabba5bcc5",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/html5-e-css3-domine-a-web-do-futuro.pdf"
+    },
+    {
+      "bookId": "introducao-a-data-science-algoritmos-de-machine-learning-e-metodos-de-analise",
+      "title": "Introdução a data science - Algoritmos de machine learning e métodos de análise",
+      "localPath": "books/introducao-a-data-science-algoritmos-de-machine-learning-e-metodos-de-analise.pdf",
+      "assetName": "introducao-a-data-science-algoritmos-de-machine-learning-e-metodos-de-analise.pdf",
+      "sizeBytes": 8586436,
+      "sha256": "7bb084779ea60dd56a46338cc9027cea7d111b69baff35907c05fc4bc26dc165",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/introducao-a-data-science-algoritmos-de-machine-learning-e-metodos-de-analise.pdf"
+    },
+    {
+      "bookId": "introducao-e-boas-praticas-em-ux-design",
+      "title": "Introdução e boas práticas em UX Design",
+      "localPath": "books/introducao-e-boas-praticas-em-ux-design.pdf",
+      "assetName": "introducao-e-boas-praticas-em-ux-design.pdf",
+      "sizeBytes": 3602094,
+      "sha256": "8be335907ffc35c4ed88836e26258ba575fedca1772835a0a6f175c144c78598",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/introducao-e-boas-praticas-em-ux-design.pdf"
+    },
+    {
+      "bookId": "introducao-a-arquitetura-e-design-de-software-uma-visao-sobre-a-plataforma-java",
+      "title": "Introdução à arquitetura e design de software: uma visão sobre a plataforma Java",
+      "localPath": "books/introducao-a-arquitetura-e-design-de-software-uma-visao-sobre-a-plataforma-java.pdf",
+      "assetName": "introducao-a-arquitetura-e-design-de-software-uma-visao-sobre-a-plataforma-java.pdf",
+      "sizeBytes": 3240009,
+      "sha256": "1fe52ecb767c3b0649d2ad93f1d227a8bfb04d911fb0ce93a200b5327f6d2385",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/introducao-a-arquitetura-e-design-de-software-uma-visao-sobre-a-plataforma-java.pdf"
+    },
+    {
+      "bookId": "jenkins-automatize-tudo-sem-complicacoes",
+      "title": "Jenkins - Automatize Tudo sem Complicações",
+      "localPath": "books/jenkins-automatize-tudo-sem-complicacoes.pdf",
+      "assetName": "jenkins-automatize-tudo-sem-complicacoes.pdf",
+      "sizeBytes": 7310476,
+      "sha256": "8c718398ae990b7d3cf5bae43be6c753786677825614e872c091ede4c84d4855",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/jenkins-automatize-tudo-sem-complicacoes.pdf"
+    },
+    {
+      "bookId": "kubernetes-tudo-sobre-orquestracao-de-conteineres",
+      "title": "Kubernetes - Tudo sobre orquestração de contêineres",
+      "localPath": "books/kubernetes-tudo-sobre-orquestracao-de-conteineres.pdf",
+      "assetName": "kubernetes-tudo-sobre-orquestracao-de-conteineres.pdf",
+      "sizeBytes": 3657509,
+      "sha256": "4d2df3734a2db823f541cbf11ed4122b912d383b3c01932ba38217a22c1175a6",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/kubernetes-tudo-sobre-orquestracao-de-conteineres.pdf"
+    },
+    {
+      "bookId": "learning-3-0-como-os-profissionais-criativos-aprendem",
+      "title": "Learning 3.0 - Como os profissionais criativos aprendem",
+      "localPath": "books/learning-3-0-como-os-profissionais-criativos-aprendem.pdf",
+      "assetName": "learning-3-0-como-os-profissionais-criativos-aprendem.pdf",
+      "sizeBytes": 1127037,
+      "sha256": "428c47ace10c2b3d0c0c7ae76cbad5a01cc9a85fe6d9f32675dc1880309e6536",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/learning-3-0-como-os-profissionais-criativos-aprendem.pdf"
+    },
+    {
+      "bookId": "managing-for-happiness",
+      "title": "Managing For Happiness",
+      "localPath": "books/managing-for-happiness.pdf",
+      "assetName": "managing-for-happiness.pdf",
+      "sizeBytes": 13545872,
+      "sha256": "a5138467594f479a74c34d686907291fbb8d4a27e7be19a5532bf6cda9438b86",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/managing-for-happiness.pdf"
+    },
+    {
+      "bookId": "mongodb-construa-novas-aplicacoes-com-novas-tecnologias",
+      "title": "MongoDB - Construa Novas Aplicações com Novas Tecnologias",
+      "localPath": "books/mongodb-construa-novas-aplicacoes-com-novas-tecnologias.pdf",
+      "assetName": "mongodb-construa-novas-aplicacoes-com-novas-tecnologias.pdf",
+      "sizeBytes": 6416890,
+      "sha256": "ede04a4a8caa4f14f6bfe9ee241ade0bb7f45197c0c490a97ae14bede39ef561",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/mongodb-construa-novas-aplicacoes-com-novas-tecnologias.pdf"
+    },
+    {
+      "bookId": "more-agile-testing-learning-journeys-for-the-whole-team",
+      "title": "More Agile Testing - Learning Journeys for the Whole Team",
+      "localPath": "books/more-agile-testing-learning-journeys-for-the-whole-team.pdf",
+      "assetName": "more-agile-testing-learning-journeys-for-the-whole-team.pdf",
+      "sizeBytes": 31912294,
+      "sha256": "6124013405077142080366ee27292a91bf20898e7c072931bc8e70a9a863b3ef",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/more-agile-testing-learning-journeys-for-the-whole-team.pdf"
+    },
+    {
+      "bookId": "metricas-ageis-obtenha-melhores-resultados-em-sua-equipe",
+      "title": "Métricas ágeis - Obtenha melhores resultados em sua equipe",
+      "localPath": "books/metricas-ageis-obtenha-melhores-resultados-em-sua-equipe.pdf",
+      "assetName": "metricas-ageis-obtenha-melhores-resultados-em-sua-equipe.pdf",
+      "sizeBytes": 7349081,
+      "sha256": "0d5ab293530fd022be9e5d3f7d3f156e58daf21f453796ae5535519ed798b433",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/metricas-ageis-obtenha-melhores-resultados-em-sua-equipe.pdf"
+    },
+    {
+      "bookId": "nosql-como-armazenar-os-dados-de-uma-aplicacao-moderna",
+      "title": "NoSQL - Como armazenar os dados de uma aplicação moderna",
+      "localPath": "books/nosql-como-armazenar-os-dados-de-uma-aplicacao-moderna.pdf",
+      "assetName": "nosql-como-armazenar-os-dados-de-uma-aplicacao-moderna.pdf",
+      "sizeBytes": 4538390,
+      "sha256": "6ea50fda014e58965f9d096e3cb7e6010a02d4d17c8dc1ebe4c5d9c0e3a04ca4",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/nosql-como-armazenar-os-dados-de-uma-aplicacao-moderna.pdf"
+    },
+    {
+      "bookId": "o-ego-e-seu-inimigo-como-dominar-seu-pior-adversario",
+      "title": "O Ego É Seu Inimigo. Como Dominar Seu Pior Adversário",
+      "localPath": "books/o-ego-e-seu-inimigo-como-dominar-seu-pior-adversario.pdf",
+      "assetName": "o-ego-e-seu-inimigo-como-dominar-seu-pior-adversario.pdf",
+      "sizeBytes": 1132721,
+      "sha256": "0b5982e1e928145a3f7609692d2d8e13cd97b8e7d9b1e0b9b9b0ce213fe5e57a",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/o-ego-e-seu-inimigo-como-dominar-seu-pior-adversario.pdf"
+    },
+    {
+      "bookId": "o-programador-apaixonado-construindo-uma-carreira-notavel-em-desenvolvimento-de-software",
+      "title": "O Programador Apaixonado - Construindo uma Carreira Notável em Desenvolvimento de Software",
+      "localPath": "books/o-programador-apaixonado-construindo-uma-carreira-notavel-em-desenvolvimento-de-software.pdf",
+      "assetName": "o-programador-apaixonado-construindo-uma-carreira-notavel-em-desenvolvimento-de-software.pdf",
+      "sizeBytes": 1230509,
+      "sha256": "44231ed79967f01bc833e9cb76663f20c51992aa98e39352ae471c9553bb14cc",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/o-programador-apaixonado-construindo-uma-carreira-notavel-em-desenvolvimento-de-software.pdf"
+    },
+    {
+      "bookId": "o-programador-pragmatico",
+      "title": "O Programador Pragmático: de aprendiz a mestre",
+      "localPath": "books/o-programador-pragmatico.pdf",
+      "assetName": "o-programador-pragmatico.pdf",
+      "sizeBytes": 1393258,
+      "sha256": "2e187d8fed84b3f5660443c0bf560ea3f9cad52232e6ca1462b976a4f7a8440b",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/o-programador-pragmatico.pdf"
+    },
+    {
+      "bookId": "oauth-2-0-proteja-suas-aplicacoes-com-o-spring-security-oauth2",
+      "title": "Oauth 2.0 Proteja Suas Aplicacoes Com O Spring Security Oauth2",
+      "localPath": "books/oauth-2-0-proteja-suas-aplicacoes-com-o-spring-security-oauth2.pdf",
+      "assetName": "oauth-2-0-proteja-suas-aplicacoes-com-o-spring-security-oauth2.pdf",
+      "sizeBytes": 4713327,
+      "sha256": "c03331ab776a7f52e928dd018cf9d45c4737932554c575780fc586dcfbe8bf1f",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/oauth-2-0-proteja-suas-aplicacoes-com-o-spring-security-oauth2.pdf"
+    },
+    {
+      "bookId": "padroes-de-projetos-solucoes-reutilizaveis-de-software-orientados-a-objetos",
+      "title": "Padrões de Projeto: soluções reutilizáveis de software orientado a objetos",
+      "localPath": "books/padroes-de-projetos-solucoes-reutilizaveis-de-software-orientados-a-objetos.pdf",
+      "assetName": "padroes-de-projetos-solucoes-reutilizaveis-de-software-orientados-a-objetos.pdf",
+      "sizeBytes": 5480257,
+      "sha256": "9168526fbb940020a835725be7ebddce7c512b9eca4e70102606d49ef7d393f0",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/padroes-de-projetos-solucoes-reutilizaveis-de-software-orientados-a-objetos.pdf"
+    },
+    {
+      "bookId": "por-que-os-generalistas-vencem-em-um-mundo-de-especialistas",
+      "title": "Por que Os Generalistas Vencem Em um Mundo de Especialistas",
+      "localPath": "books/por-que-os-generalistas-vencem-em-um-mundo-de-especialistas.pdf",
+      "assetName": "por-que-os-generalistas-vencem-em-um-mundo-de-especialistas.pdf",
+      "sizeBytes": 2683783,
+      "sha256": "c792454b084ed208ddbba01f343397b22c98e913a59d3044756b287458fa3d72",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/por-que-os-generalistas-vencem-em-um-mundo-de-especialistas.pdf"
+    },
+    {
+      "bookId": "principios-de-design-e-padroes-de-projeto",
+      "title": "Princípios de Design e Padrões de Projeto",
+      "localPath": "books/principios-de-design-e-padroes-de-projeto.pdf",
+      "assetName": "principios-de-design-e-padroes-de-projeto.pdf",
+      "sizeBytes": 776455,
+      "sha256": "dc963059a32f410ffd8424685555f8e479bb59898b9a04dbb09621fe4573b1b6",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/principios-de-design-e-padroes-de-projeto.pdf"
+    },
+    {
+      "bookId": "progressive-web-apps-construa-aplicacoes-progressivas-com-react",
+      "title": "Progressive web apps - Construa aplicações progressivas com React",
+      "localPath": "books/progressive-web-apps-construa-aplicacoes-progressivas-com-react.pdf",
+      "assetName": "progressive-web-apps-construa-aplicacoes-progressivas-com-react.pdf",
+      "sizeBytes": 5259574,
+      "sha256": "8164e4e6f04476775d7d7c83f50e52be1e10a05f5cbf2fb402167cd17172c6d7",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/progressive-web-apps-construa-aplicacoes-progressivas-com-react.pdf"
+    },
+    {
+      "bookId": "rest-construa-api-s-inteligentes-de-maneira-simples",
+      "title": "REST - Construa API's inteligentes de maneira simples",
+      "localPath": "books/rest-construa-api-s-inteligentes-de-maneira-simples.pdf",
+      "assetName": "rest-construa-api-s-inteligentes-de-maneira-simples.pdf",
+      "sizeBytes": 5751274,
+      "sha256": "b6fbe6a7269ef5d46f584d2798e7e64a79129a5cc1fd19e01da4e6e6f3d2a8f3",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/rest-construa-api-s-inteligentes-de-maneira-simples.pdf"
+    },
+    {
+      "bookId": "range-why-generalists-triumph-in-a-specialized-world",
+      "title": "Range - Why Generalists Triumph in a Specialized World",
+      "localPath": "books/range-why-generalists-triumph-in-a-specialized-world.pdf",
+      "assetName": "range-why-generalists-triumph-in-a-specialized-world.pdf",
+      "sizeBytes": 3129839,
+      "sha256": "30961f1320aef596f94995a350c75bedfce77da662ea2d3217df8c09423f9d78",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/range-why-generalists-triumph-in-a-specialized-world.pdf"
+    },
+    {
+      "bookId": "real-world-kanban-do-less-accomplish-more-with-lean-thinking",
+      "title": "Real-World Kanban - Do Less, Accomplish More with Lean Thinking",
+      "localPath": "books/real-world-kanban-do-less-accomplish-more-with-lean-thinking.pdf",
+      "assetName": "real-world-kanban-do-less-accomplish-more-with-lean-thinking.pdf",
+      "sizeBytes": 10703275,
+      "sha256": "d98b43689e77966065f033416ef2155a6ebc95acc806615f54718722bdab84fb",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/real-world-kanban-do-less-accomplish-more-with-lean-thinking.pdf"
+    },
+    {
+      "bookId": "refatoracao-aperfeicoando-o-design-de-codigos-existentes",
+      "title": "Refatoração - Aperfeiçoando o Design de Códigos Existentes",
+      "localPath": "books/refatoracao-aperfeicoando-o-design-de-codigos-existentes.pdf",
+      "assetName": "refatoracao-aperfeicoando-o-design-de-codigos-existentes.pdf",
+      "sizeBytes": 2785860,
+      "sha256": "2e85bb71faa1e7865720042317b918e38c2acc1f63540ca52ae6756d5ab0ac79",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/refatoracao-aperfeicoando-o-design-de-codigos-existentes.pdf"
+    },
+    {
+      "bookId": "seo-pratico-seu-site-na-primeira-pagina-das-buscas",
+      "title": "SEO Prático - Seu Site na Primeira Página das Buscas",
+      "localPath": "books/seo-pratico-seu-site-na-primeira-pagina-das-buscas.pdf",
+      "assetName": "seo-pratico-seu-site-na-primeira-pagina-das-buscas.pdf",
+      "sizeBytes": 3341234,
+      "sha256": "c96598cf87b3296aa7bd998a73ff5e7ecc18e7b704d2e4bafc3946292e7b0679",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/seo-pratico-seu-site-na-primeira-pagina-das-buscas.pdf"
+    },
+    {
+      "bookId": "soa-aplicado-integrando-com-web-services-e-alem",
+      "title": "SOA Aplicado - Integrando com web services e além",
+      "localPath": "books/soa-aplicado-integrando-com-web-services-e-alem.pdf",
+      "assetName": "soa-aplicado-integrando-com-web-services-e-alem.pdf",
+      "sizeBytes": 6073745,
+      "sha256": "1b8cefa9f2cd48bc30a05289766a19497896cbf94fc462621c33889d060c18de",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/soa-aplicado-integrando-com-web-services-e-alem.pdf"
+    },
+    {
+      "bookId": "scrum-gestao-agil-para-projetos-de-sucesso",
+      "title": "Scrum: gestão ágil para projetos de sucesso",
+      "localPath": "books/scrum-gestao-agil-para-projetos-de-sucesso.pdf",
+      "assetName": "scrum-gestao-agil-para-projetos-de-sucesso.pdf",
+      "sizeBytes": 6897020,
+      "sha256": "756363be8b5b45250dbd840c833622691097a3318a2666f67289d95e18874c2a",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/scrum-gestao-agil-para-projetos-de-sucesso.pdf"
+    },
+    {
+      "bookId": "scrum-360-um-guia-completo-e-pratico-de-agilidade",
+      "title": "Scrum 360 - Um guia completo e prático de agilidade",
+      "localPath": "books/scrum-360-um-guia-completo-e-pratico-de-agilidade.pdf",
+      "assetName": "scrum-360-um-guia-completo-e-pratico-de-agilidade.pdf",
+      "sizeBytes": 926035,
+      "sha256": "7a5c431d068233995564ebe26e2a77ea6051083c8c46516179e05f820553f83c",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/scrum-360-um-guia-completo-e-pratico-de-agilidade.pdf"
+    },
+    {
+      "bookId": "secrets-of-a-buccaneer-scholar-how-self-education-and-the-pursuit-of-passion-can-lead-to-a-lifetime-of-success",
+      "title": "Secrets of a Buccaneer-Scholar - How Self-Education and the Pursuit of Passion Can Lead to a Lifetime of Success",
+      "localPath": "books/secrets-of-a-buccaneer-scholar-how-self-education-and-the-pursuit-of-passion-can-lead-to-a-lifetime-of-success.pdf",
+      "assetName": "secrets-of-a-buccaneer-scholar-how-self-education-and-the-pursuit-of-passion-can-lead-to-a-lifetime-of-success.pdf",
+      "sizeBytes": 22099141,
+      "sha256": "c8e15ef087aad3f59bd479f3468758676eb4d16c9cfab01f554aeb370b69ff62",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/secrets-of-a-buccaneer-scholar-how-self-education-and-the-pursuit-of-passion-can-lead-to-a-lifetime-of-success.pdf"
+    },
+    {
+      "bookId": "soft-skills-the-software-developer-s-life-manual",
+      "title": "Soft Skills - The Software Developer's Life Manual",
+      "localPath": "books/soft-skills-the-software-developer-s-life-manual.pdf",
+      "assetName": "soft-skills-the-software-developer-s-life-manual.pdf",
+      "sizeBytes": 13957472,
+      "sha256": "d46fb6573033afc56de290249f5339e003b946ae29455fb4248b067d944beeb9",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/soft-skills-the-software-developer-s-life-manual.pdf"
+    },
+    {
+      "bookId": "sprint",
+      "title": "Sprint",
+      "localPath": "books/sprint.pdf",
+      "assetName": "sprint.pdf",
+      "sizeBytes": 4314059,
+      "sha256": "4989ed63fe22d98ba1df4c3ed464612ae355ddb6d5bd3455ec3b2c67ba331548",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/sprint.pdf"
+    },
+    {
+      "bookId": "tdd-desenvolvimento-guiado-por-testes",
+      "title": "TDD: desenvolvimento guiado por testes",
+      "localPath": "books/tdd-desenvolvimento-guiado-por-testes.pdf",
+      "assetName": "tdd-desenvolvimento-guiado-por-testes.pdf",
+      "sizeBytes": 1194066,
+      "sha256": "ee3f34aac653c36123b27dc88fe57963b93f3076cf5a57c0280ea1317d734ba6",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/tdd-desenvolvimento-guiado-por-testes.pdf"
+    },
+    {
+      "bookId": "test-driven-development-teste-e-design-no-mundo-real",
+      "title": "Test-Driven Development - Teste e Design no Mundo Real",
+      "localPath": "books/test-driven-development-teste-e-design-no-mundo-real.pdf",
+      "assetName": "test-driven-development-teste-e-design-no-mundo-real.pdf",
+      "sizeBytes": 1420067,
+      "sha256": "2dc02d923d3c2831269c0365840c83daf1f411be729fb0373527543ac220e9f7",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/test-driven-development-teste-e-design-no-mundo-real.pdf"
+    },
+    {
+      "bookId": "testes-automatizados-de-software-um-guia-pratico",
+      "title": "Testes Automatizados de Software - Um Guia Prático",
+      "localPath": "books/testes-automatizados-de-software-um-guia-pratico.pdf",
+      "assetName": "testes-automatizados-de-software-um-guia-pratico.pdf",
+      "sizeBytes": 902608,
+      "sha256": "cbeae5af4344caa96bbf61568602bb8674bcfd83799dd73d578f24612e247016",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/testes-automatizados-de-software-um-guia-pratico.pdf"
+    },
+    {
+      "bookId": "the-cambridge-handbook-of-the-learning-sciences",
+      "title": "The Cambridge Handbook of the Learning Sciences",
+      "localPath": "books/the-cambridge-handbook-of-the-learning-sciences.pdf",
+      "assetName": "the-cambridge-handbook-of-the-learning-sciences.pdf",
+      "sizeBytes": 29459034,
+      "sha256": "70253184add3175713279bbccca779f76f80f25bd2f6b417e044d38f9f97c38d",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/the-cambridge-handbook-of-the-learning-sciences.pdf"
+    },
+    {
+      "bookId": "the-mythical-man-month-essays-on-software-engineering",
+      "title": "The Mythical Man-Month: Essays on Software Engineering",
+      "localPath": "books/the-mythical-man-month-essays-on-software-engineering.pdf",
+      "assetName": "the-mythical-man-month-essays-on-software-engineering.pdf",
+      "sizeBytes": 11446957,
+      "sha256": "9765594ec9da26f32f3ce1d99f3972cdf6300737d403b432872d2639254f6e63",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/the-mythical-man-month-essays-on-software-engineering.pdf"
+    },
+    {
+      "bookId": "the-passionate-programmer-creating-a-remarkable-career-in-software-development",
+      "title": "The Passionate Programmer - Creating a Remarkable Career in Software Development",
+      "localPath": "books/the-passionate-programmer-creating-a-remarkable-career-in-software-development.pdf",
+      "assetName": "the-passionate-programmer-creating-a-remarkable-career-in-software-development.pdf",
+      "sizeBytes": 1219895,
+      "sha256": "70e77d0e55df79a60c49d3bd9a40f4f1fc82869204e39dd3b6578143f71214b6",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/the-passionate-programmer-creating-a-remarkable-career-in-software-development.pdf"
+    },
+    {
+      "bookId": "the-software-craftsman-professionalism-pragmatism-pride",
+      "title": "The Software Craftsman - Professionalism, Pragmatism, Pride",
+      "localPath": "books/the-software-craftsman-professionalism-pragmatism-pride.pdf",
+      "assetName": "the-software-craftsman-professionalism-pragmatism-pride.pdf",
+      "sizeBytes": 893234,
+      "sha256": "c9d1d7a5c2413519b306390e0bd3f982c302e3e5776d0e142ce2cb8e2399cc45",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/the-software-craftsman-professionalism-pragmatism-pride.pdf"
+    },
+    {
+      "bookId": "thoughtworks-antologia-brasil-historias-de-aprendizado-e-inovacao",
+      "title": "ThoughtWorks Antologia Brasil - Histórias de aprendizado e inovação",
+      "localPath": "books/thoughtworks-antologia-brasil-historias-de-aprendizado-e-inovacao.pdf",
+      "assetName": "thoughtworks-antologia-brasil-historias-de-aprendizado-e-inovacao.pdf",
+      "sizeBytes": 7409577,
+      "sha256": "734f7f117bb462ceedf956b29521706fa9166a29a587f81a657389f0aae005ae",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/thoughtworks-antologia-brasil-historias-de-aprendizado-e-inovacao.pdf"
+    },
+    {
+      "bookId": "trabalho-eficaz-com-codigo-legado",
+      "title": "Trabalho Eficaz com Código Legado",
+      "localPath": "books/trabalho-eficaz-com-codigo-legado.pdf",
+      "assetName": "trabalho-eficaz-com-codigo-legado.pdf",
+      "sizeBytes": 24939590,
+      "sha256": "fdb8b95669909e071d04b6d64e24a6e88b1f28702e1769a86eaa782f5e128b08",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/trabalho-eficaz-com-codigo-legado.pdf"
+    },
+    {
+      "bookId": "ux-e-usabilidade-aplicados-em-mobile-e-web",
+      "title": "UX e Usabilidade Aplicados em Mobile e Web",
+      "localPath": "books/ux-e-usabilidade-aplicados-em-mobile-e-web.pdf",
+      "assetName": "ux-e-usabilidade-aplicados-em-mobile-e-web.pdf",
+      "sizeBytes": 13521597,
+      "sha256": "cc9d9c93be32f66980a65932ae79f7fee80df303a05bcac9b33a32ecb53d8a10",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/ux-e-usabilidade-aplicados-em-mobile-e-web.pdf"
+    },
+    {
+      "bookId": "web-design-responsivo-paginas-adaptaveis-para-todos-os-dispositivos",
+      "title": "Web Design Responsivo - Páginas adaptáveis para todos os dispositivos",
+      "localPath": "books/web-design-responsivo-paginas-adaptaveis-para-todos-os-dispositivos.pdf",
+      "assetName": "web-design-responsivo-paginas-adaptaveis-para-todos-os-dispositivos.pdf",
+      "sizeBytes": 4661893,
+      "sha256": "ee39f7cae89752c799b88e011d6f675381ad0f1b1c43ac06efc532c984db710e",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/web-design-responsivo-paginas-adaptaveis-para-todos-os-dispositivos.pdf"
+    },
+    {
+      "bookId": "extreme-programming-praticas-para-o-dia-a-dia-no-desenvolvimento-agil-de-software",
+      "title": "eXtreme Programming - Práticas para o dia a dia no desenvolvimento ágil de software",
+      "localPath": "books/extreme-programming-praticas-para-o-dia-a-dia-no-desenvolvimento-agil-de-software.pdf",
+      "assetName": "extreme-programming-praticas-para-o-dia-a-dia-no-desenvolvimento-agil-de-software.pdf",
+      "sizeBytes": 911102,
+      "sha256": "f7485553948f39153df4ed205712cb3940123fa442d19f6f7a3fef6afa3189cb",
+      "downloadUrlTemplate": "https://github.com/{owner}/TechLibrary/releases/download/books-v1/extreme-programming-praticas-para-o-dia-a-dia-no-desenvolvimento-agil-de-software.pdf"
+    }
+  ],
+  "blocked": [
+    {
+      "bookId": "bdd-in-action-behavior-driven-development-for-the-whole-software-lifecycle",
+      "title": "BDD in Action - Behavior-Driven Development for the Whole Software Lifecycle",
+      "reason": "personal_data"
+    },
+    {
+      "bookId": "big-data-tecnicas-e-tecnologias-para-extracao-de-valor-dos-dados",
+      "title": "Big Data - Técnicas e tecnologias para extração de valor dos dados",
+      "reason": "personal_data"
+    },
+    {
+      "bookId": "css-eficiente-tecnicas-e-ferramentas-que-fazem-a-diferenca-nos-seus-estilos",
+      "title": "CSS Eficiente - Técnicas e ferramentas que fazem a diferença nos seus estilos",
+      "reason": "personal_data"
+    },
+    {
+      "bookId": "lean-enterprise-como-empresas-de-alta-performance-inovam-em-escala",
+      "title": "LEAN ENTERPRISE - Como empresas de alta performance inovam em escala",
+      "reason": "personal_data"
+    }
+  ]
+}

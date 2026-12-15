@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "mode": "github",
+  "repository": {
+    "owner": "Smizmaul-ti",
+    "name": "TechLibrary",
+    "branch": "main",
+    "visibility": "public"
+  },
+  "backupRepository": {
+    "owner": "Smizmaul-ti",
+    "name": "TechLibrary-backup",
+    "visibility": "private"
+  },
+  "links": {
+    "readOnline": "{pdf}",
+    "download": "https://github.com/Smizmaul-ti/TechLibrary/raw/refs/heads/main/{pdf}"
+  },
+  "profiles": {
+    "local": {
+      "readOnline": "{pdf}",
+      "download": "{pdf}"
+    },
+    "github": {
+      "readOnline": "{pdf}",
+      "download": "https://github.com/Smizmaul-ti/TechLibrary/raw/refs/heads/main/{pdf}"
+    }
+  },
+  "notes": "Tech Library V1 (Git tradicional): leitura online por caminho relativo e download direto em profiles.github. No momento da publicação, altere 'mode' para 'github', copie 'profiles.github' para 'links' e execute python3 scripts/generate_readme.py."
+}
