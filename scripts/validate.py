@@ -125,7 +125,9 @@ gen2 = subprocess.run([sys.executable, str(ROOT / "scripts/generate_readme.py"),
 check(hashlib.sha256(gen.encode()).hexdigest() == hashlib.sha256(gen2.encode()).hexdigest(), "geração não reproduzível")
 check(readme.count('width="82"') == 104, f"linhas de livro: {readme.count('width=\"80\"')}")
 check("*" not in re.sub(r"\*\*.*?\*\*", "", readme), "asterisco solto no README")
-check("## Tech Library" in readme, "rodapé sem Tech Library")
+check("### Tech Library" in readme, "rodapé sem Tech Library")
+check(">Download<" not in readme and "· Download" not in readme, "link direto Download ainda presente no catálogo")
+check(readme.count(">Ler online<") == 104, f"links Ler online: {readme.count('>Ler online<')}")
 check("ABOUT" not in readme, "menção a ABOUT")
 check("icon-cat-" in readme and "divider-light.svg" in readme, "ícones específicos ou divisórias verdes ausentes")
 check("Buscar por título" not in readme and "techlibrary-search" not in readme, "controle de pesquisa presente na V1")
@@ -133,7 +135,6 @@ for needle in (
     "Livros e referências em tecnologia",
     "Selecionar categoria",
     "Ler online",
-    "Download",
     "Conhecimento organizado para a comunidade de tecnologia.",
     "Desenvolvido e mantido por Lucas Smizmaul.",
 ):

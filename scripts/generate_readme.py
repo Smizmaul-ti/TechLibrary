@@ -42,42 +42,42 @@ HEADER_ALT = (
     "técnicas para estudo, consulta e evolução profissional em tecnologia."
 )
 
-METRICS_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 559 36" width="559" height="36" role="img" aria-label="{aria}">
+METRICS_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 462 30" width="462" height="30" role="img" aria-label="{aria}">
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
-    <!-- Grupo 1: Biblioteca (3 livros verticais, 24x24, y=6..30) -->
+    <!-- Grupo 1: Biblioteca (20x20, y=5..25) -->
     <g transform="translate(4 0)">
-      <g fill="none" stroke="{accent}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="1.2" y="10.9" width="5.6" height="18.2" rx="1.4"/>
-        <rect x="9.2" y="6.9" width="5.6" height="22.2" rx="1.4"/>
-        <rect x="17.2" y="8.9" width="5.6" height="20.2" rx="1.4"/>
+      <g fill="none" stroke="{accent}" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="1.0" y="9.1" width="4.6" height="15.1" rx="1.2"/>
+        <rect x="7.7" y="5.75" width="4.6" height="18.5" rx="1.2"/>
+        <rect x="14.4" y="7.4" width="4.6" height="16.8" rx="1.2"/>
       </g>
-      <text x="35" y="25" font-size="20" fill="{text}"><tspan font-weight="700" fill="{strong}">{books_count}</tspan> <tspan font-weight="400" fill="{muted}">Livros</tspan></text>
+      <text x="29" y="20.5" font-size="16" fill="{text}"><tspan font-weight="700" fill="{strong}">{books_count}</tspan> <tspan font-weight="400" fill="{muted}">Livros</tspan></text>
     </g>
 
-    <line x1="153" y1="6" x2="153" y2="30" stroke="{sep}" stroke-width="1"/>
+    <line x1="126" y1="5" x2="126" y2="25" stroke="{sep}" stroke-width="1"/>
 
-    <!-- Grupo 2: Categorias (24x24, y=6..30) -->
-    <g transform="translate(177 0)">
-      <g fill="none" stroke="{accent}" stroke-width="1.8" stroke-linejoin="round">
-        <rect x="1.9" y="6.9" width="9.2" height="9.2" rx="2"/>
-        <rect x="14.9" y="6.9" width="9.2" height="9.2" rx="2"/>
-        <rect x="1.9" y="19.9" width="9.2" height="9.2" rx="2"/>
-        <rect x="14.9" y="19.9" width="9.2" height="9.2" rx="2"/>
+    <!-- Grupo 2: Categorias (20x20, y=5..25) -->
+    <g transform="translate(146 0)">
+      <g fill="none" stroke="{accent}" stroke-width="1.5" stroke-linejoin="round">
+        <rect x="1.5" y="5.75" width="7.6" height="7.6" rx="1.6"/>
+        <rect x="12.4" y="5.75" width="7.6" height="7.6" rx="1.6"/>
+        <rect x="1.5" y="16.65" width="7.6" height="7.6" rx="1.6"/>
+        <rect x="12.4" y="16.65" width="7.6" height="7.6" rx="1.6"/>
       </g>
-      <text x="36" y="25" font-size="20" fill="{text}"><tspan font-weight="700" fill="{strong}">{cats_count}</tspan> <tspan font-weight="400" fill="{muted}">Áreas do conhecimento</tspan></text>
+      <text x="30" y="20.5" font-size="16" fill="{text}"><tspan font-weight="700" fill="{strong}">{cats_count}</tspan> <tspan font-weight="400" fill="{muted}">Áreas do conhecimento</tspan></text>
     </g>
 
-    <line x1="454" y1="6" x2="454" y2="30" stroke="{sep}" stroke-width="1"/>
+    <line x1="376" y1="5" x2="376" y2="25" stroke="{sep}" stroke-width="1"/>
 
-    <!-- Grupo 3: Idiomas (BR · US, sem globo) -->
-    <g transform="translate(478 0)">
-      <g transform="translate(0 9.6) scale(1.2)">
+    <!-- Grupo 3: Idiomas (BR · US, 20x14, y=8..22) -->
+    <g transform="translate(396 0)">
+      <g transform="translate(0 8)">
         <rect width="20" height="14" rx="2" fill="#009B3A"/>
         <polygon points="10,2 18,7 10,12 2,7" fill="#FFDF00"/>
         <circle cx="10" cy="7" r="3" fill="#002776"/>
       </g>
-      <circle cx="38" cy="18" r="2.0" fill="{muted}"/>
-      <g transform="translate(52 9.6) scale(1.2)">
+      <circle cx="31" cy="15" r="1.7" fill="{muted}"/>
+      <g transform="translate(42 8)">
         <clipPath id="usFlag"><rect width="20" height="14" rx="2"/></clipPath>
         <g clip-path="url(#usFlag)">
           <rect width="20" height="14" fill="#FFFFFF"/>
@@ -124,8 +124,7 @@ def credits(book: dict) -> str:
 def link_set(book: dict, dist: dict) -> str:
     pdf = href(book["files"]["pdf"])
     read = dist["links"]["readOnline"].replace("{pdf}", pdf)
-    down = dist["links"]["download"].replace("{pdf}", pdf)
-    items = [f'<a href="{read}">Ler online</a>', f'<a href="{down}">Download</a>']
+    items = [f'<a href="{read}">Ler online</a>']
     if book.get("official_url"):
         items.append(f'<a href="{escape(book["official_url"], quote=True)}">Edição oficial</a>')
     return " · ".join(items)
@@ -179,12 +178,12 @@ def build() -> tuple[str, int, list[str]]:
     out = [
         '<p align="center"><picture>',
         '<source media="(prefers-color-scheme: dark)" srcset="assets/branding/techlibrary-header-dark.svg">',
-        f'<img src="assets/branding/techlibrary-header-light.svg" alt="{escape(HEADER_ALT, quote=True)}" width="100%">',
+        f'<img src="assets/branding/techlibrary-header-light.svg" alt="{escape(HEADER_ALT, quote=True)}" width="740">',
         "</picture></p>",
         "",
         '<p align="center"><picture>',
         '<source media="(prefers-color-scheme: dark)" srcset="assets/branding/techlibrary-metrics-dark.svg">',
-        f'<img src="assets/branding/techlibrary-metrics-light.svg" alt="{escape(metrics_alt, quote=True)}" width="559">',
+        f'<img src="assets/branding/techlibrary-metrics-light.svg" alt="{escape(metrics_alt, quote=True)}" width="462">',
         "</picture></p>",
         "",
         "<details>",
@@ -205,7 +204,7 @@ def build() -> tuple[str, int, list[str]]:
     for category in categories:
         icon = CATEGORY_ICONS[category]
         out += [
-            f'### <img src="assets/branding/{icon}" width="20" height="20" alt=""> {category}',
+            f'#### <img src="assets/branding/{icon}" width="17" height="17" alt=""> {category}',
             divider,
             "",
         ]
@@ -217,7 +216,7 @@ def build() -> tuple[str, int, list[str]]:
         "",
         '<div align="center">',
         "",
-        "## Tech Library",
+        "### Tech Library",
         "",
         "<sub>Conhecimento organizado para a comunidade de tecnologia.</sub><br>"
         "<sub>Iniciativa independente, de caráter educacional e sem fins lucrativos, criada para apoiar estudantes e profissionais de tecnologia em sua jornada de aprendizado.<br>"
