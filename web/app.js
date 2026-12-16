@@ -44,8 +44,6 @@
     categoryFilter: document.getElementById("category-filter"),
     langButtons: Array.from(document.querySelectorAll(".lang-btn")),
     clearAll: document.getElementById("clear-all"),
-    categoryNav: document.getElementById("category-nav"),
-    categoryNavList: document.getElementById("category-nav-list"),
     resultsCounter: document.getElementById("results-counter"),
     statusBox: document.getElementById("catalog-status"),
     catalogRoot: document.getElementById("catalog-root"),
@@ -244,21 +242,6 @@
       opt.value = cat;
       opt.textContent = cat;
       els.categoryFilter.appendChild(opt);
-
-      const li = document.createElement("li");
-      const a = document.createElement("a");
-      a.href = `#${slugify(cat)}`;
-      a.textContent = cat;
-      a.addEventListener("click", () => {
-        if (state.category !== "all" && state.category !== cat) {
-          state.category = "all";
-          els.categoryFilter.value = "all";
-          renderCatalog();
-        }
-        els.categoryNav.open = false;
-      });
-      li.appendChild(a);
-      els.categoryNavList.appendChild(li);
     });
   }
 
